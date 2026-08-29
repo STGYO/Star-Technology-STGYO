@@ -20,18 +20,16 @@ ServerEvents.recipes((event) => {
     event.recipes.gtceu
         .forge_hammer(id('sands_to_dust'))
         .itemInputs('#minecraft:smelts_to_glass')
-        .itemOutputs('exnihilosequentia:dust')
+        .itemOutputs('exdeorum:dust')
         .duration(10)
         .EUt(16);
 
     event.recipes.gtceu
         .forge_hammer(id('blackstone_crushing'))
         .itemInputs('minecraft:blackstone')
-        .itemOutputs('exnihilosequentia:crushed_blackstone')
+        .itemOutputs('exdeorum:crushed_blackstone')
         .duration(10)
         .EUt(16);
 
-    event.recipes.create
-        .crushing('exnihilosequentia:crushed_blackstone', 'minecraft:blackstone')
-        .id(id('crushing/blackstone'));
+    event.recipes.create.crushing('exdeorum:crushed_blackstone', 'minecraft:blackstone').id(id('crushing/blackstone'));
 });

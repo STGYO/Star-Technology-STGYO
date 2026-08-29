@@ -86,7 +86,7 @@
 				id: "1C116CCF53EC0709"
 				item: {
 					Count: 1
-					id: "simplybackpacks:commonbackpack"
+					id: "sophisticatedbackpacks:backpack"
 					tag: { }
 				}
 				type: "item"

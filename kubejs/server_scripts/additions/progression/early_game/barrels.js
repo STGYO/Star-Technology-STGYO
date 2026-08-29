@@ -30,7 +30,7 @@ global.notHardmode(() => {
 
         sbarrel('cobblestone', 'minecraft:water', 'minecraft:lava', 0);
         sbarrel('obsidian', 'minecraft:lava', 'minecraft:water', 10);
-        sbarrel('blackstone', 'exnihilosequentia:witch_water', 'minecraft:lava', 0);
+        sbarrel('blackstone', 'exdeorum:witch_water', 'minecraft:lava', 0);
 
         event.recipes.gtceu
             .stone_barrel(id(`tempered_glass`))
@@ -48,20 +48,20 @@ global.notHardmode(() => {
                 .duration(15);
         };
 
-        barrel('minecraft:clay', 'exnihilosequentia:dust', 'minecraft:water');
+        barrel('minecraft:clay', 'exdeorum:dust', 'minecraft:water');
         barrel('minecraft:mud', 'minecraft:dirt', 'minecraft:water');
-        barrel('minecraft:pointed_dripstone', 'exnihilosequentia:crushed_dripstone', 'minecraft:water');
-        barrel('minecraft:brown_mushroom_block', 'exnihilosequentia:mycelium_spores', 'exnihilosequentia:witch_water');
-        barrel('minecraft:red_mushroom_block', 'minecraft:brown_mushroom_block', 'exnihilosequentia:witch_water');
-        barrel('minecraft:soul_sand', '#minecraft:smelts_to_glass', 'exnihilosequentia:witch_water');
-        barrel('minecraft:soul_soil', 'minecraft:coarse_dirt', 'exnihilosequentia:witch_water');
-        barrel('minecraft:blackstone', 'minecraft:cobblestone', 'exnihilosequentia:witch_water');
-        barrel('minecraft:slime_block', 'minecraft:red_mushroom_block', 'exnihilosequentia:witch_water');
-        barrel('minecraft:tube_coral_block', 'exnihilosequentia:tube_coral_larva', 'exnihilosequentia:sea_water');
-        barrel('minecraft:brain_coral_block', 'exnihilosequentia:brain_coral_larva', 'exnihilosequentia:sea_water');
-        barrel('minecraft:bubble_coral_block', 'exnihilosequentia:bubble_coral_larva', 'exnihilosequentia:sea_water');
-        barrel('minecraft:fire_coral_block', 'exnihilosequentia:fire_coral_larva', 'exnihilosequentia:sea_water');
-        barrel('minecraft:horn_coral_block', 'exnihilosequentia:horn_coral_larva', 'exnihilosequentia:sea_water');
+        barrel('minecraft:pointed_dripstone', 'exdeorum:crushed_dripstone', 'minecraft:water');
+        barrel('minecraft:brown_mushroom_block', 'exdeorum:mycelium_spores', 'exdeorum:witch_water');
+        barrel('minecraft:red_mushroom_block', 'minecraft:brown_mushroom_block', 'exdeorum:witch_water');
+        barrel('minecraft:soul_sand', '#minecraft:smelts_to_glass', 'exdeorum:witch_water');
+        barrel('minecraft:soul_soil', 'minecraft:coarse_dirt', 'exdeorum:witch_water');
+        barrel('minecraft:blackstone', 'minecraft:cobblestone', 'exdeorum:witch_water');
+        barrel('minecraft:slime_block', 'minecraft:red_mushroom_block', 'exdeorum:witch_water');
+        barrel('minecraft:tube_coral_block', 'exdeorum:tube_coral_larva', 'exdeorum:sea_water');
+        barrel('minecraft:brain_coral_block', 'exdeorum:brain_coral_larva', 'exdeorum:sea_water');
+        barrel('minecraft:bubble_coral_block', 'exdeorum:bubble_coral_larva', 'exdeorum:sea_water');
+        barrel('minecraft:fire_coral_block', 'exdeorum:fire_coral_larva', 'exdeorum:sea_water');
+        barrel('minecraft:horn_coral_block', 'exdeorum:horn_coral_larva', 'exdeorum:sea_water');
 
         const compost = [
             'minecraft:hanging_roots',
@@ -76,18 +76,18 @@ global.notHardmode(() => {
             'minecraft:lily_pad',
             'minecraft:sweet_berries',
             'minecraft:red_mushroom',
-            'exnihilosequentia:grass_seeds',
+            'exdeorum:grass_seeds',
             'minecraft:brown_mushroom',
             'minecraft:spider_eye',
             'minecraft:melon_slice',
             'minecraft:sugar_cane',
             'minecraft:fern',
             'minecraft:bamboo',
-            'exnihilosequentia:mycelium_spores',
+            'exdeorum:mycelium_spores',
             'minecraft:bread',
             'minecraft:glow_berries',
             'minecraft:cactus',
-            'exnihilosequentia:silkworm',
+            'exdeorum:silkworm',
             '#minecraft:flowers',
             '#forge:seeds',
             '#forge:crops',
@@ -111,8 +111,8 @@ global.notHardmode(() => {
                 .duration(400);
         };
 
-        transformation('exnihilosequentia:sea_water', '#minecraft:smelts_to_glass');
-        transformation('exnihilosequentia:witch_water', 'exnihilosequentia:mycelium_spores');
+        transformation('exdeorum:sea_water', '#minecraft:smelts_to_glass');
+        transformation('exdeorum:witch_water', 'exdeorum:mycelium_spores');
 
         event
             .shaped(Item.of('gtceu:large_barrel'), ['PSP', 'IBI', 'PSP'], {

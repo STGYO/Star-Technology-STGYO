@@ -321,25 +321,23 @@ ServerEvents.recipes((event) => {
         .EUt(GTValues.VHA[GTValues.ULV]);
 
     //Infinity Cells
-    ['minecraft:sand', 'minecraft:gravel', 'exnihilosequentia:dust', 'exnihilosequentia:crushed_blackstone'].forEach(
-        (Sediment) => {
-            event.shaped(
-                Item.of('expatternprovider:infinity_cell', `{record:{"#c":"ae2:i",id:"${Sediment}"}}`),
-                ['BAB', 'CDC', 'FEF'],
-                {
-                    A: 'gtceu:luv_electric_piston',
-                    B: Sediment,
-                    C: 'gtceu:double_netherite_certus_quartz_skystone_alloy_plate',
-                    D: Item.of(
-                        'expatternprovider:infinity_cell',
-                        `{record:{"#c":"ae2:i",id:"minecraft:cobblestone"}}`
-                    ).strongNBT(),
-                    E: 'gtceu:luv_conveyor_module',
-                    F: 'gtceu:pure_netherite_gear',
-                }
-            );
-        }
-    );
+    ['minecraft:sand', 'minecraft:gravel', 'exdeorum:dust', 'exdeorum:crushed_blackstone'].forEach((Sediment) => {
+        event.shaped(
+            Item.of('expatternprovider:infinity_cell', `{record:{"#c":"ae2:i",id:"${Sediment}"}}`),
+            ['BAB', 'CDC', 'FEF'],
+            {
+                A: 'gtceu:luv_electric_piston',
+                B: Sediment,
+                C: 'gtceu:double_netherite_certus_quartz_skystone_alloy_plate',
+                D: Item.of(
+                    'expatternprovider:infinity_cell',
+                    `{record:{"#c":"ae2:i",id:"minecraft:cobblestone"}}`
+                ).strongNBT(),
+                E: 'gtceu:luv_conveyor_module',
+                F: 'gtceu:pure_netherite_gear',
+            }
+        );
+    });
 
     //General AE
     event.recipes.gtceu

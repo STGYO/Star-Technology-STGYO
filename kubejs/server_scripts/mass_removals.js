@@ -17,11 +17,11 @@ ServerEvents.recipes((event) => {
         'thermal:machine_crafter',
         'thermal:machine_smelter',
         'thermal:machine_press',
-        'exnihilosequentia:flint_mesh',
-        'exnihilosequentia:iron_mesh',
-        'exnihilosequentia:diamond_mesh',
-        'exnihilosequentia:emerald_mesh',
-        'exnihilosequentia:netherite_mesh',
+        'exdeorum:flint_mesh',
+        'exdeorum:iron_mesh',
+        'exdeorum:diamond_mesh',
+        'exdeorum:emerald_mesh',
+        'exdeorum:netherite_mesh',
         'thermal:obsidian_glass',
         'thermal:signalum_glass',
         'thermal:lumium_glass',
@@ -39,7 +39,7 @@ ServerEvents.recipes((event) => {
         'thermal:fluid_cell',
         'thermal:energy_cell',
         'fluxnetworks:flux_dust',
-        'exnihilosequentia:end_cake',
+        'exdeorum:end_cake',
         'systeams:steam_dynamo',
         'systeams:stirling_boiler',
         'systeams:lapidary_boiler',
@@ -86,10 +86,10 @@ ServerEvents.recipes((event) => {
         'createdieselgenerators:gasoline',
         'createdieselgenerators:pumpjack_hole',
         'exmachinis:item_buffer',
-        'exnihilosequentia:mechanical_sieve',
-        'exnihilosequentia:mechanical_hammer',
+        'exdeorum:mechanical_sieve',
+        'exdeorum:mechanical_hammer',
         'systeams:frost_boiler',
-        'exnihilosequentia:golden_mesh',
+        'exdeorum:golden_mesh',
         'minecraft:mycelium',
         'thermal:gunpowder_4',
         'thermal:dirt_crafting',
@@ -110,7 +110,7 @@ ServerEvents.recipes((event) => {
         'thermal_extra:sticky_ball_to_paper',
         'farmersdelight:paper_from_tree_bark',
         'create:pressing/sugar_cane',
-        'exnihilo:fluid_item/ens_slime',
+        'exdeorum:fluid_item/ens_slime',
         'gtceu:shaped/good_circuit_board',
         'thermal:rubber_from_vine',
         'thermal:rubber_from_dandelion',
@@ -189,10 +189,10 @@ ServerEvents.recipes((event) => {
         'thermal:crystallizer',
         'thermal:press',
         'thermal:smelter',
-        'exnihilosequentia:precipitate',
-        'exnihilosequentia:compost',
-        'exnihilosequentia:solidifying',
-        'exnihilosequentia:transition',
+        'exdeorum:precipitate',
+        'exdeorum:compost',
+        'exdeorum:solidifying',
+        'exdeorum:transition',
         'expatternprovider:cutter',
         'ae2:inscriber',
         'ae2:charger',
@@ -215,22 +215,22 @@ ServerEvents.recipes((event) => {
 
     event.remove({ input: 'minecraft:fire_charge' });
 
-    event.remove({ type: 'exnihilosequentia:sifting', input: '#forge:gravel' });
+    event.remove({ type: 'exdeorum:sifting', input: '#forge:gravel' });
     event.remove({
-        type: 'exnihilosequentia:sifting',
-        input: 'exnihilosequentia:crushed_netherrack',
+        type: 'exdeorum:sifting',
+        input: 'exdeorum:crushed_netherrack',
     });
-    event.remove({ type: 'exnihilosequentia:sifting', input: '#minecraft:sand' });
-    event.remove({ type: 'exnihilosequentia:sifting', input: 'minecraft:sand' });
-    event.remove({ type: 'exnihilosequentia:sifting', input: 'exnihilosequentia:dust' });
-    event.remove({ type: 'exnihilosequentia:sifting', input: 'minecraft:soul_sand' });
-    event.remove({ type: 'exnihilosequentia:sifting', input: 'minecraft:dirt' });
-    event.remove({ type: 'exnihilosequentia:sifting', input: 'minecraft:mud' });
+    event.remove({ type: 'exdeorum:sifting', input: '#minecraft:sand' });
+    event.remove({ type: 'exdeorum:sifting', input: 'minecraft:sand' });
+    event.remove({ type: 'exdeorum:sifting', input: 'exdeorum:dust' });
+    event.remove({ type: 'exdeorum:sifting', input: 'minecraft:soul_sand' });
+    event.remove({ type: 'exdeorum:sifting', input: 'minecraft:dirt' });
+    event.remove({ type: 'exdeorum:sifting', input: 'minecraft:mud' });
     event.remove({
-        type: 'exnihilosequentia:sifting',
-        input: 'exnihilosequentia:crushed_end_stone',
+        type: 'exdeorum:sifting',
+        input: 'exdeorum:crushed_end_stone',
     });
-    event.remove({ output: /exnihilosequentia:.*doll/ });
+    event.remove({ output: /exdeorum:.*doll/ });
 
     event.remove({ input: 'minecraft:fire_charge' });
     event.remove({ input: 'thermal:earth_charge' });
@@ -253,12 +253,12 @@ ServerEvents.recipes((event) => {
     event.replaceInput({ input: 'create:zinc_ingot' }, 'create:zinc_ingot', 'gtceu:zinc_ingot');
     event.remove({ output: /thermal:.*_ingot/ });
     event.remove({ input: /thermal:.*_ingot/ });
-    event.remove({ output: /exnihilosequentia:.*_ingot/ });
-    event.remove({ input: /exnihilosequentia:.*_ingot/ });
+    event.remove({ output: /exdeorum:.*_ingot/ });
+    event.remove({ input: /exdeorum:.*_ingot/ });
     event.remove({ output: /thermal:.*_nugget/ });
     event.remove({ input: /thermal:.*_nugget/ });
-    event.remove({ output: /exnihilosequentia:.*_nugget/ });
-    event.remove({ input: /exnihilosequentia:.*_nugget/ });
+    event.remove({ output: /exdeorum:.*_nugget/ });
+    event.remove({ input: /exdeorum:.*_nugget/ });
     event.remove({ input: Item.of('createdieselgenerators:mold') });
     event.remove({ output: 'createdieselgenerators:mold' });
     event.remove({ id: /create:crushing\/.*horse_armor/ });

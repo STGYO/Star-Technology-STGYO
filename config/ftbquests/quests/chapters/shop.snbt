@@ -775,7 +775,7 @@
 			dependencies: ["26D3E2C0599B43B2"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:string_mesh"
+				id: "exdeorum:string_mesh"
 				tag: {
 					Enchantments: [{
 						id: "minecraft:fortune"
@@ -788,7 +788,7 @@
 				id: "41FE7F9FA9C83F58"
 				item: {
 					Count: 1
-					id: "exnihilosequentia:string_mesh"
+					id: "exdeorum:string_mesh"
 					tag: {
 						Enchantments: [{
 							id: "minecraft:fortune"
@@ -804,7 +804,7 @@
 				{
 					consume_items: true
 					id: "425FD56B90832122"
-					item: "exnihilosequentia:string_mesh"
+					item: "exdeorum:string_mesh"
 					match_nbt: true
 					type: "item"
 				}
@@ -825,7 +825,7 @@
 			dependencies: ["26D3E2C0599B43B2"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:string_mesh"
+				id: "exdeorum:string_mesh"
 				tag: {
 					Enchantments: [{
 						id: "minecraft:fortune"
@@ -838,7 +838,7 @@
 				id: "185E82BDEAD4D6E3"
 				item: {
 					Count: 1
-					id: "exnihilosequentia:string_mesh"
+					id: "exdeorum:string_mesh"
 					tag: {
 						Enchantments: [{
 							id: "minecraft:efficiency"
@@ -854,7 +854,7 @@
 				{
 					consume_items: true
 					id: "661C89B6A3FEDFCD"
-					item: "exnihilosequentia:string_mesh"
+					item: "exdeorum:string_mesh"
 					match_nbt: true
 					type: "item"
 				}
@@ -879,7 +879,7 @@
 			dependency_requirement: "one_started"
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:string_mesh"
+				id: "exdeorum:string_mesh"
 				tag: {
 					Enchantments: [{
 						id: "minecraft:fortune"
@@ -892,7 +892,7 @@
 				id: "7C3B25220E6DAFA3"
 				item: {
 					Count: 1
-					id: "exnihilosequentia:string_mesh"
+					id: "exdeorum:string_mesh"
 					tag: {
 						Enchantments: [
 							{
@@ -916,7 +916,7 @@
 					id: "1E9280CC106CAAFF"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:string_mesh"
+						id: "exdeorum:string_mesh"
 						tag: {
 							Enchantments: [{
 								id: "minecraft:fortune"
@@ -948,7 +948,7 @@
 			dependency_requirement: "one_started"
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:string_mesh"
+				id: "exdeorum:string_mesh"
 				tag: {
 					Enchantments: [{
 						id: "minecraft:fortune"
@@ -961,7 +961,7 @@
 				id: "7B9618C612531343"
 				item: {
 					Count: 1
-					id: "exnihilosequentia:string_mesh"
+					id: "exdeorum:string_mesh"
 					tag: {
 						Enchantments: [
 							{
@@ -985,7 +985,7 @@
 					id: "06DA5607ECC1661B"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:string_mesh"
+						id: "exdeorum:string_mesh"
 						tag: {
 							Enchantments: [{
 								id: "minecraft:efficiency"
@@ -1011,13 +1011,13 @@
 		{
 			can_repeat: true
 			dependencies: ["26D3E2C0599B43B2"]
-			icon: "exnihilosequentia:string_mesh"
+			icon: "exdeorum:string_mesh"
 			id: "55AB09B50F6C6180"
 			rewards: [{
 				id: "1A125B2191226FB3"
 				item: {
 					Count: 1
-					id: "exnihilosequentia:string_mesh"
+					id: "exdeorum:string_mesh"
 					tag: {
 						Enchantments: [
 							{
@@ -1039,7 +1039,7 @@
 				{
 					consume_items: true
 					id: "5AC4C4F5843C6759"
-					item: "exnihilosequentia:string_mesh"
+					item: "exdeorum:string_mesh"
 					match_nbt: true
 					type: "item"
 				}
@@ -1171,7 +1171,7 @@
 					id: "32DB3DA27E572CEA"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:diamond_crook"
+						id: "exdeorum:diamond_crook"
 						tag: {
 							Damage: 0
 						}
@@ -1183,7 +1183,7 @@
 					id: "01FA1C18B3DC7FF1"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:diamond_hammer"
+						id: "exdeorum:diamond_hammer"
 						tag: {
 							Damage: 0
 						}

@@ -8,6 +8,7 @@
 !panoramas/
 !scripts/
 !compile_data/
+!docs/
 !.github/
 
 # Add files in main directory
@@ -16,6 +17,7 @@
 !LICENSE
 !panorama.dat
 !README.md
+!docs/*.md
 
 # Specific exclusion - config folder
 config/*
@@ -40,7 +42,6 @@ config/*
 !config/craftpresence.json
 !config/createlowheated-common.toml
 !config/emi.css
-!config/exnihilosequentia-common.toml
 !config/expatternprovider-common.toml
 !config/fluxnetworks-common.toml
 !config/gtceu.yaml

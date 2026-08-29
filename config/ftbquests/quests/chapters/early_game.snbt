@@ -119,7 +119,7 @@
 		{
 			dependencies: ["5B3D8132C90D790B"]
 			description: ["{ftbquests.early_game.crooking.description}"]
-			icon: "exnihilosequentia:silkworm"
+			icon: "exdeorum:silkworm"
 			id: "7717C0904590E303"
 			rewards: [{
 				id: "5380F2CC96F110C1"
@@ -133,7 +133,7 @@
 						Count: 1
 						id: "itemfilters:tag"
 						tag: {
-							value: "exnihilosequentia:crook"
+							value: "exdeorum:crook"
 						}
 					}
 					title: "{ftbquests.early_game.crooking.item_title}"
@@ -141,7 +141,7 @@
 				}
 				{
 					id: "500B92E80E4385E4"
-					item: "exnihilosequentia:silkworm"
+					item: "exdeorum:silkworm"
 					type: "item"
 				}
 				{
@@ -157,7 +157,7 @@
 		{
 			dependencies: ["7717C0904590E303"]
 			description: ["{ftbquests.early_game.sieves_and_meshes.description}"]
-			icon: "exnihilosequentia:string_mesh"
+			icon: "exdeorum:string_mesh"
 			id: "26D3E2C0599B43B2"
 			rewards: [{
 				id: "53AC48361C91255D"
@@ -167,12 +167,12 @@
 			tasks: [
 				{
 					id: "6465D0617E5F08D3"
-					item: "exnihilosequentia:oak_sieve"
+					item: "exdeorum:oak_sieve"
 					type: "item"
 				}
 				{
 					id: "265F42A889691127"
-					item: "exnihilosequentia:string_mesh"
+					item: "exdeorum:string_mesh"
 					type: "item"
 				}
 			]
@@ -183,7 +183,7 @@
 		{
 			dependencies: ["5B3D8132C90D790B"]
 			description: ["{ftbquests.early_game.oak_crucible.description}"]
-			icon: "exnihilosequentia:oak_crucible"
+			icon: "exdeorum:oak_crucible"
 			id: "03ACC7D2577A2C66"
 			rewards: [{
 				id: "19602A061AC57EFF"
@@ -193,7 +193,7 @@
 			tasks: [
 				{
 					id: "1D63B14A7B78BA38"
-					item: "exnihilosequentia:oak_crucible"
+					item: "exdeorum:oak_crucible"
 					type: "item"
 				}
 				{
@@ -232,7 +232,7 @@
 				{
 					count: 4L
 					id: "18540F033A0DC299"
-					item: { Count: 4, id: "exnihilosequentia:stone_pebble" }
+					item: { Count: 4, id: "exdeorum:stone_pebble" }
 					type: "item"
 				}
 				{
@@ -266,7 +266,7 @@
 				}
 				{
 					id: "39C8DFC876E33DA9"
-					item: "exnihilosequentia:crushed_blackstone"
+					item: "exdeorum:crushed_blackstone"
 					type: "item"
 				}
 			]
@@ -296,7 +296,7 @@
 				}
 				{
 					id: "0E442497B1CEEB4C"
-					item: "exnihilosequentia:dust"
+					item: "exdeorum:dust"
 					type: "item"
 				}
 				{
@@ -308,35 +308,35 @@
 							items: [
 								{
 									Count: 1b
-									id: "exnihilosequentia:stone_hammer"
+									id: "exdeorum:stone_hammer"
 									tag: {
 										Damage: 0
 									}
 								}
 								{
 									Count: 1b
-									id: "exnihilosequentia:andesite_hammer"
+									id: "exdeorum:andesite_hammer"
 									tag: {
 										Damage: 0
 									}
 								}
 								{
 									Count: 1b
-									id: "exnihilosequentia:granite_hammer"
+									id: "exdeorum:granite_hammer"
 									tag: {
 										Damage: 0
 									}
 								}
 								{
 									Count: 1b
-									id: "exnihilosequentia:diorite_hammer"
+									id: "exdeorum:diorite_hammer"
 									tag: {
 										Damage: 0
 									}
 								}
 								{
 									Count: 1b
-									id: "exnihilosequentia:diamond_hammer"
+									id: "exdeorum:diamond_hammer"
 									tag: {
 										Damage: 0
 									}
@@ -392,7 +392,7 @@
 				}
 				{
 					id: "38AD2B4A34552396"
-					item: "exnihilosequentia:mycelium_spores"
+					item: "exdeorum:mycelium_spores"
 					type: "item"
 				}
 				{
@@ -1313,7 +1313,7 @@
 				"53A9BA26813A1141"
 			]
 			description: ["{ftbquests.early_game.lava.description}"]
-			icon: "exnihilosequentia:fired_crucible"
+			icon: "exdeorum:fired_crucible"
 			id: "29F1EAF3E87A50F5"
 			rewards: [{
 				id: "737438312AE496B4"
@@ -1324,12 +1324,12 @@
 				{
 					count: 7L
 					id: "1B1757C9B87730C5"
-					item: "exnihilosequentia:porcelain_clay"
+					item: "exdeorum:porcelain_clay"
 					type: "item"
 				}
 				{
 					id: "096224F9DA71BC98"
-					item: "exnihilosequentia:fired_crucible"
+					item: "exdeorum:fired_crucible"
 					type: "item"
 				}
 			]
@@ -1728,7 +1728,7 @@
 			}]
 			tasks: [{
 				id: "6CCD95924315B284"
-				item: "exnihilosequentia:witch_water_bucket"
+				item: "exdeorum:witch_water_bucket"
 				type: "item"
 			}]
 			title: "{ftbquests.early_game.witch_water.title}"

@@ -141,7 +141,7 @@
 				}
 				{
 					id: "0588BDEE5331BAF1"
-					item: "exnihilosequentia:grass_seeds"
+					item: "exdeorum:grass_seeds"
 					type: "item"
 				}
 				{
@@ -183,14 +183,14 @@
 			dependencies: ["26D3E2C0599B43B2"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:dust"
+				id: "exdeorum:dust"
 				tag: { }
 			}
 			id: "6781AB81FA054CD0"
 			tasks: [
 				{
 					id: "7E33062A0A0FCCA1"
-					item: "exnihilosequentia:dust"
+					item: "exdeorum:dust"
 					type: "item"
 				}
 				{
@@ -247,14 +247,14 @@
 			dependencies: ["26D3E2C0599B43B2"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:dust"
+				id: "exdeorum:dust"
 				tag: { }
 			}
 			id: "7718CDD1E61BB47A"
 			tasks: [
 				{
 					id: "6BB290C1B8575DCB"
-					item: "exnihilosequentia:dust"
+					item: "exdeorum:dust"
 					type: "item"
 				}
 				{
@@ -407,7 +407,7 @@
 					id: "0A0C71B32A4D7538"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:tube_coral_larva"
+						id: "exdeorum:tube_coral_larva"
 						tag: { }
 					}
 					type: "item"
@@ -416,7 +416,7 @@
 					id: "2C8C3962DFE63C5E"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:brain_coral_larva"
+						id: "exdeorum:brain_coral_larva"
 						tag: { }
 					}
 					type: "item"
@@ -425,7 +425,7 @@
 					id: "2BB67D5CA85E1A6F"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:bubble_coral_larva"
+						id: "exdeorum:bubble_coral_larva"
 						tag: { }
 					}
 					type: "item"
@@ -434,7 +434,7 @@
 					id: "1333A59997BE95C7"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:fire_coral_larva"
+						id: "exdeorum:fire_coral_larva"
 						tag: { }
 					}
 					type: "item"
@@ -443,7 +443,7 @@
 					id: "0F731DE890C26B45"
 					item: {
 						Count: 1
-						id: "exnihilosequentia:horn_coral_larva"
+						id: "exdeorum:horn_coral_larva"
 						tag: { }
 					}
 					type: "item"
@@ -521,14 +521,14 @@
 			dependencies: ["26D3E2C0599B43B2"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:crushed_blackstone"
+				id: "exdeorum:crushed_blackstone"
 				tag: { }
 			}
 			id: "6C0C9B95A8DAB5D1"
 			tasks: [
 				{
 					id: "68954273617B329C"
-					item: "exnihilosequentia:crushed_blackstone"
+					item: "exdeorum:crushed_blackstone"
 					type: "item"
 				}
 				{
@@ -690,14 +690,14 @@
 			dependencies: ["2D1184752D7ACA66"]
 			icon: {
 				Count: 1
-				id: "exnihilosequentia:sea_water_bucket"
+				id: "exdeorum:sea_water_bucket"
 				tag: { }
 			}
 			id: "08C8FF38DC514F71"
 			tasks: [
 				{
 					id: "30F469B02F7C4C74"
-					item: "exnihilosequentia:sea_water_bucket"
+					item: "exdeorum:sea_water_bucket"
 					optional_task: true
 					type: "item"
 				}

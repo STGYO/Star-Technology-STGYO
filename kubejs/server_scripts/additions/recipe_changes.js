@@ -39,10 +39,7 @@ ServerEvents.recipes((event) => {
             .rock_breaker(id(`${stone}`))
             .notConsumable(`minecraft:${stone}`)
             .itemOutputs(`minecraft:${stone}`)
-            .adjacentFluids(
-                'minecraft:lava',
-                stone === 'blackstone' ? 'exnihilosequentia:witch_water' : 'minecraft:water'
-            )
+            .adjacentFluids('minecraft:lava', stone === 'blackstone' ? 'exdeorum:witch_water' : 'minecraft:water')
             .duration(16)
             .EUt(7);
     });

@@ -121,7 +121,7 @@ global.notHardmode(() => {
             let output = stone === 'dripstone' ? 'dripstone_block' : stone === 'stone' ? 'cobblestone' : stone;
             event.recipes.gtceu
                 .compressor(id(`compress_${stone}_pebble`))
-                .itemInputs(`4x exnihilosequentia:${stone}_pebble`)
+                .itemInputs(`4x exdeorum:${stone}_pebble`)
                 .itemOutputs(`minecraft:${output}`)
                 .duration(50)
                 .EUt(2);

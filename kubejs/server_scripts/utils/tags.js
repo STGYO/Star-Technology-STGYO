@@ -25,12 +25,12 @@ ServerEvents.tags('item', (event) => {
         event.remove('forge:tools/knives', `farmersdelight:${item}_knife`);
     });
 
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:string_mesh');
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:flint_mesh');
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:iron_mesh');
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:diamond_mesh');
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:emerald_mesh');
-    event.add('exnihilosequentia:mesh', 'exnihilosequentia:netherite_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:string_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:flint_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:iron_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:diamond_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:emerald_mesh');
+    event.add('exdeorum:mesh', 'exdeorum:netherite_mesh');
 
     [
         'diamond',
@@ -131,7 +131,7 @@ ServerEvents.tags('item', (event) => {
         /thermal_extra:.*_gear/,
         /thermal_extra:.*_hammer/,
     ];
-    const xxnihilo = [/exnihilosequentia:.*_ingot/, /exnihilosequentia:.*_nugget/];
+    const xxnihilo = [/exdeorum:.*_ingot/, /exdeorum:.*_nugget/];
     const create = [
         /create:zinc_.*/,
         /create:copper.*/,
