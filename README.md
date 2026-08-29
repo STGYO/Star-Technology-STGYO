@@ -1,28 +1,42 @@
-# Star Technology(StarT for short)
-<a href="https://StarT-Dev-Team.github.io/StarT-Wiki/">Official Wiki</a>
-<p style="text-align: center;">🚀 Minecraft 1.20.1 | ⚙️ GregTech CEu Modern | 🛠️ Work in Progress</p>
-<p style="text-align: center;">Minimum RAM: 4GB | Recommended: 6GB+</p>
-<h1 style="text-align: center;">What is Star Technology?</h1>
+# Star Technology STGYO
 
-Star Technology is one of the first **GregTech CEu Modern** modpacks for **Minecraft 1.19.2**, now fully updated to **1.20.1**! While still under development, the pack is fully playable **up to Maxwell(_mid UIV_)**, with **Post-UHV content actively being worked on!**
+A lightweight Superflat-focused fork of Star Technology for Minecraft 1.20.1 and Forge 47.4.20.
 
-This is **not** a beginner-friendly modpack, but we are constantly improving accessibility to make it more approachable for new players.
+## Direction
 
-***
+This project keeps the core Star Technology GregTech progression while changing the world model from skyblock to Superflat.
 
-<h1 style="text-align: center;">Key Features</h1>
+Core progression:
 
-✨ **Deep & Extensive Progression** – Built on GregTech CEu Modern's foundation, with custom additions to spice up the gameplay and introduce progression beyond **UHV**!  
-🌌 **Unique Resource Gathering** – Start with **Ex Nihilo**, then advance into **void miners, oil drilling rigs**, and complex but rewarding **processing lines**.  
-🌀 **Dimensional Travel** – Explore the universe via **stargates**!  
-📖 **Comprehensive Quest Book** – Updated with every release to guide your journey.  
-🐱 **Komaru** – Your loyal feline companion, here to emotionally support you through the grind!
+- GregTech Modern - StarT Fork
+- Create
+- Ex Deorum
+- Applied Energistics 2
+- Stargates and dimensional travel
+- Star Technology quest progression
 
-Inspired by legendary **GregTech modpacks** like _Nomifactory_, _GregTech: New Horizons_, and _Technological Journey_, **Star Technology** brings their best ideas into a **skyblock setting**. Huge respect to their creators—check them out too!
+The early resource-generation progression is being migrated from Ex Nihilo: Sequentia to Ex Deorum.
 
-***
+## Storage
 
-<h1 style="text-align: center;">Join the Community!</h1>
+- Sophisticated Backpacks
+- Sophisticated Storage
+- Sophisticated Core
+- Colossal Chests
+- Tom's Simple Storage
 
-💬 [**\[Discord Server\]**](https://discord.gg/startechnology) – Share your progress, get support, and chat with fellow players and devs!  
-🐞 [**\[Issue Tracker\]**](https://github.com/StarT-Dev-Team/star-technology/issues) – Report bugs & help us improve the modpack!
+Simply Backpacks is not part of this version.
+
+## QoL
+
+Existing QoL features are intentionally retained, including Jet Boots, AE2 addons, Effortless Building, and other useful convenience mods.
+
+## Performance
+
+The pack uses a conservative performance stack first. Additional server and simulation optimizations are tested individually to avoid overlapping optimizations and compatibility problems with GregTech, Create, AE2, KubeJS, and Stargates.
+
+## Development
+
+The `superflat-lightweight` branch is the active development branch. The original `main` branch remains the Star Technology-derived baseline.
+
+See `docs/MOD-AUDIT.md` for the mod-selection rules and build plan.
