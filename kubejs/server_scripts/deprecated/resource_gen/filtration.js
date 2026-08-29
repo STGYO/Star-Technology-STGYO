@@ -6,14 +6,14 @@
     event.shapeless(Item.of(output, 1),[input, '#forge:tools/hammers'])
   };
 
-  crush('gtceu:granite_dust','exnihilosequentia:crushed_granite');
-  crush('gtceu:andesite_dust','exnihilosequentia:crushed_andesite');
-  crush('gtceu:diorite_dust','exnihilosequentia:crushed_diorite');
+  crush('gtceu:granite_dust','exdeorum:crushed_granite');
+  crush('gtceu:andesite_dust','exdeorum:crushed_andesite');
+  crush('gtceu:diorite_dust','exdeorum:crushed_diorite');
 
   //stone barrel
   //mixing
   event.custom({
-      "type": "exnihilosequentia:transition",
+      "type": "exdeorum:transition",
       "catalyst": {
         "item": "gtceu:granite_dust"
       },
@@ -23,7 +23,7 @@
   });
 
   event.custom({
-      "type": "exnihilosequentia:transition",
+      "type": "exdeorum:transition",
       "catalyst": {
         "item": "gtceu:andesite_dust"
       },
@@ -33,7 +33,7 @@
   });
 
   event.custom({
-      "type": "exnihilosequentia:transition",
+      "type": "exdeorum:transition",
       "catalyst": {
         "item": "gtceu:diorite_dust"
       },
@@ -44,34 +44,34 @@
 
   //drying
   event.custom({
-    "type": "exnihilosequentia:precipitate",
+    "type": "exdeorum:precipitate",
     "fluid": ('gtceu:iron_mixture 1000'),
     "input": {
-        "item": "exnihilosequentia:dust"},
+        "item": "exdeorum:dust"},
     "result": 'kubejs:coagulated_iron_mixture'
   });
 
   event.custom({
-    "type": "exnihilosequentia:precipitate",
+    "type": "exdeorum:precipitate",
     "fluid": ('gtceu:copper_mixture 1000'),
     "input": {
-        "item": "exnihilosequentia:dust"},
+        "item": "exdeorum:dust"},
     "result": 'kubejs:coagulated_copper_mixture'
   });
 
   event.custom({
-    "type": "exnihilosequentia:precipitate",
+    "type": "exdeorum:precipitate",
     "fluid": ('gtceu:quartz_mixture 1000'),
     "input": {
-        "item": "exnihilosequentia:dust"},
+        "item": "exdeorum:dust"},
     "result": 'kubejs:coagulated_quartz_mixture'
   });
 
   event.custom({
-    "type": "exnihilosequentia:precipitate",
+    "type": "exdeorum:precipitate",
     "fluid": ('minecraft:lava 1000'),
     "input": {
-        "item": "exnihilosequentia:dust"},
+        "item": "exdeorum:dust"},
     "result": 'kubejs:coagulated_lava'
   });
 
@@ -131,7 +131,7 @@
   //hammer 
   function hammer(input, output, chance){
     event.custom({
-        "type": "exnihilosequentia:crushing",
+        "type": "exdeorum:crushing",
         "input": {
           "item": input},
         "results": [{

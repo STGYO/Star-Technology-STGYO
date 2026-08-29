@@ -6,7 +6,7 @@ global.notHardmode(() => {
         event
             .shaped(Item.of('gtceu:mechanical_sieve'), ['ESE', 'PDP', 'BMB'], {
                 E: '#gtceu:circuits/ulv',
-                S: '#exnihilosequentia:sieves',
+                S: '#exdeorum:sieves',
                 D: 'gtceu:lv_electric_piston',
                 P: 'gtceu:brass_plate',
                 B: 'gtceu:lv_electric_motor',
@@ -48,14 +48,14 @@ global.notHardmode(() => {
 
         event
             .shaped(Item.of('kubejs:meshblock'), ['SMS', 'MMM', 'SMS'], {
-                M: 'exnihilosequentia:string_mesh',
+                M: 'exdeorum:string_mesh',
                 S: 'gtceu:treated_wood_rod',
             })
             .id('start:shaped/mesh_block');
 
         event.recipes.gtceu
             .assembler(id('meshblock'))
-            .itemInputs('5x exnihilosequentia:string_mesh', '4x gtceu:treated_wood_rod')
+            .itemInputs('5x exdeorum:string_mesh', '4x gtceu:treated_wood_rod')
             .itemOutputs('kubejs:meshblock')
             .circuit(6)
             .duration(50)
@@ -65,7 +65,7 @@ global.notHardmode(() => {
             event.recipes.gtceu
                 .mechanical_sieve(id(`${input.path}_sieving`))
                 .itemInputs(`64x ${input}`)
-                .notConsumable(`exnihilosequentia:string_mesh`)
+                .notConsumable(`exdeorum:string_mesh`)
                 .itemOutputs(outputs)
                 .duration(800)
                 .EUt(GTValues.VA[GTValues.LV]);
@@ -92,13 +92,13 @@ global.notHardmode(() => {
             '16x minecraft:amethyst_shard',
             '16x minecraft:emerald',
         ]);
-        mechanicalSieving('exnihilosequentia:dust', [
+        mechanicalSieving('exdeorum:dust', [
             '16x minecraft:redstone',
             '4x minecraft:ender_pearl',
             '16x minecraft:glowstone_dust',
             '4x gtceu:sulfur_dust',
         ]);
-        mechanicalSieving('exnihilosequentia:crushed_blackstone', [
+        mechanicalSieving('exdeorum:crushed_blackstone', [
             '16x gtceu:crushed_galena_ore',
             '16x gtceu:crushed_stibnite_ore',
         ]);

@@ -651,7 +651,7 @@
 						tag: {
 							record: {
 								"#c": "ae2:i"
-								id: "exnihilosequentia:dust"
+								id: "exdeorum:dust"
 							}
 						}
 					}
@@ -666,7 +666,7 @@
 						tag: {
 							record: {
 								"#c": "ae2:i"
-								id: "exnihilosequentia:crushed_blackstone"
+								id: "exdeorum:crushed_blackstone"
 							}
 						}
 					}

@@ -33,8 +33,8 @@ ServerEvents.recipes((event) => {
 
     essenceFluid('water', 0, 20, 'gtceu:distilled_water 2500');
     essenceFluid('water', 1, 20, 'gtceu:salt_water 5000');
-    essenceFluid('water', 2, 20, 'exnihilosequentia:witch_water 5000');
-    essenceFluid('water', 3, 20, 'exnihilosequentia:sea_water 5000');
+    essenceFluid('water', 2, 20, 'exdeorum:witch_water 5000');
+    essenceFluid('water', 3, 20, 'exdeorum:sea_water 5000');
     essenceFluid('air', 1, 20, 'gtceu:air 16000');
     essenceFluid('air', 2, 1560, 'gtceu:nether_air 16000');
     essenceFluid('air', 3, 1560, 'gtceu:ender_air 16000');

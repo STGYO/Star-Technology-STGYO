@@ -7,7 +7,7 @@ Targeted modifications to existing mod recipes.
 | File | Description |
 |---|---|
 | [`create_hypertubes.js`](create_hypertubes.js) | Adjusts Create Hypertube recipes. |
-| [`exnihilo.js`](exnihilo.js) | Modifies Ex Nihilo Sequentia recipes (sieve meshes, crucibles, etc.). |
+| [`exdeorum.js`](exdeorum.js) | Modifies Ex Deorum recipes (sieve meshes, crucibles, etc.). |
 | [`flux_networks.js`](flux_networks.js) | Modifies Flux Networks recipes. |
 | [`functional_storage.js`](functional_storage.js) | Modifies Functional Storage (drawer) recipes. |
 | [`general.js`](general.js) | Miscellaneous cross-mod recipe tweaks. |

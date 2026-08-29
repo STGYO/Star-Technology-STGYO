@@ -23,7 +23,7 @@ ServerEvents.recipes((event) => {
 
     nuggetFixMod('create');
     nuggetFixMod('thermal');
-    nuggetFixMod('exnihilosequentia');
+    nuggetFixMod('exdeorum');
 
     // Create
     event
@@ -123,7 +123,7 @@ ServerEvents.recipes((event) => {
 
     // Vanilla
     event.recipes.create
-        .item_application('minecraft:mycelium', ['minecraft:grass_block', 'exnihilosequentia:mycelium_spores'])
+        .item_application('minecraft:mycelium', ['minecraft:grass_block', 'exdeorum:mycelium_spores'])
         .id('start:item_application/mycelium');
 
     event.shaped('2x minecraft:sponge', ['CMC', 'CTC', 'CMC'], {

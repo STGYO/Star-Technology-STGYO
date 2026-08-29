@@ -5,7 +5,7 @@ global.notHardmode(() => {
         event
             .shaped('gtceu:ulv_casket', ['RPR', 'SMS', 'TTT'], {
                 T: 'gtceu:treated_wood_slab',
-                M: 'exnihilosequentia:string_mesh',
+                M: 'exdeorum:string_mesh',
                 R: 'gtceu:rubber_ring',
                 P: 'gtceu:wrought_iron_plate',
                 S: 'gtceu:treated_wood_rod',

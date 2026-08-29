@@ -5,13 +5,13 @@ global.notHardmode(() => {
             dirt: 'minecraft:dirt',
             gravel: 'minecraft:gravel',
             sand: 'minecraft:sand',
-            dust: 'exnihilosequentia:dust',
-            blackstone: 'exnihilosequentia:crushed_blackstone',
+            dust: 'exdeorum:dust',
+            blackstone: 'exdeorum:crushed_blackstone',
             mud: 'minecraft:mud',
             rootedDirt: 'minecraft:rooted_dirt',
             mycelium: 'minecraft:mycelium',
-            gran: 'exnihilosequentia:crushed_granite',
-            dior: 'exnihilosequentia:crushed_diorite',
+            gran: 'exdeorum:crushed_granite',
+            dior: 'exdeorum:crushed_diorite',
         };
 
         const SIEVING_RECIPE_HANDLER = {
@@ -83,7 +83,7 @@ global.notHardmode(() => {
             build: (event) => {
                 SIEVING_RECIPE_HANDLER.recipes.forEach((recipe) => {
                     event.custom({
-                        type: `exnihilosequentia:sifting`,
+                        type: `exdeorum:sifting`,
                         input: recipe.input,
                         result: recipe.result,
                         rolls: [
@@ -115,8 +115,8 @@ global.notHardmode(() => {
         const gravel = 'minecraft:gravel';
         const cdirt = 'minecraft:coarse_dirt';
         const sand = 'minecraft:sand';
-        const dust = 'exnihilosequentia:dust';
-        const black = 'exnihilosequentia:crushed_blackstone';
+        const dust = 'exdeorum:dust';
+        const black = 'exdeorum:crushed_blackstone';
         const mud = 'minecraft:mud';
         const rdirt = 'minecraft:rooted_dirt';
         const myc = 'minecraft:mycelium';
@@ -126,7 +126,7 @@ global.notHardmode(() => {
         const sieve = (mesh, chance, input, result, wlog) => {
             event
                 .custom({
-                    type: `exnihilosequentia:sifting`,
+                    type: `exdeorum:sifting`,
                     input: input,
                     result: result,
                     rolls: [
@@ -144,7 +144,7 @@ global.notHardmode(() => {
         /*
         function hammer(input, result) {
             event.custom({
-                type: `exnihilosequentia:hammer`,
+                type: `exdeorum:hammer`,
                 input: input,
                 results: [result],
             });
@@ -154,7 +154,7 @@ global.notHardmode(() => {
         /*
         function heat(block, heat) {
             event.custom({
-                type: `exnihilosequentia:heat`,
+                type: `exdeorum:heat`,
                 block: block,
                 amount: heat,
             });
@@ -183,14 +183,14 @@ global.notHardmode(() => {
             .add('minecraft:sugar_cane', 0.1)
             .add('thermal:slime_mushroom_spores', 0.25)
             .add('minecraft:mangrove_propagule', 0.15)
-            .add('exnihilosequentia:mycelium_spores', 0.2)
+            .add('exdeorum:mycelium_spores', 0.2)
             // Rooted Dirt Sieving
             .input(csi.rootedDirt)
             .add('thermal:flax_seeds', 0.15)
             .add('minecraft:potato', 0.15)
             .add('minecraft:carrot', 0.15)
             .add('minecraft:beetroot_seeds', 0.15)
-            .add('exnihilosequentia:grass_seeds', 0.15)
+            .add('exdeorum:grass_seeds', 0.15)
             .add('minecraft:bamboo', 0.15)
             .add('minecraft:wheat_seeds', 0.15)
             .add('farmersdelight:rice_panicle', 0.05)
@@ -200,11 +200,11 @@ global.notHardmode(() => {
             // Waterlogged Sand Sieving
             .input(csi.sand)
             .waterlogged(true)
-            .add('exnihilosequentia:brain_coral_larva', 0.05)
-            .add('exnihilosequentia:tube_coral_larva', 0.05)
-            .add('exnihilosequentia:bubble_coral_larva', 0.05)
-            .add('exnihilosequentia:horn_coral_larva', 0.05)
-            .add('exnihilosequentia:fire_coral_larva', 0.05)
+            .add('exdeorum:brain_coral_larva', 0.05)
+            .add('exdeorum:tube_coral_larva', 0.05)
+            .add('exdeorum:bubble_coral_larva', 0.05)
+            .add('exdeorum:horn_coral_larva', 0.05)
+            .add('exdeorum:fire_coral_larva', 0.05)
             .add('minecraft:sea_pickle', 0.05)
             .add('kelp', 0.15)
             .add('minecraft:seagrass', 0.15)
@@ -239,30 +239,30 @@ global.notHardmode(() => {
             .add('minecraft:brown_mushroom', 0.05)
             .add('minecraft:red_mushroom', 0.05)
             .add('minecraft:dirt', 0.5)
-            .add('exnihilosequentia:mycelium_spores', 0.3)
+            .add('exdeorum:mycelium_spores', 0.3)
             // Pebbles
             .input(csi.gran)
-            .add('exnihilosequentia:andesite_pebble', 0.05)
-            .add('exnihilosequentia:basalt_pebble', 0.05)
-            .add('exnihilosequentia:blackstone_pebble', 0.05)
-            .add('exnihilosequentia:calcite_pebble', 0.05)
-            .add('exnihilosequentia:deepslate_pebble', 0.05)
-            .add('exnihilosequentia:diorite_pebble', 0.05)
-            .add('exnihilosequentia:dripstone_pebble', 0.05)
-            .add('exnihilosequentia:granite_pebble', 0.05)
-            .add('exnihilosequentia:stone_pebble', 0.05)
-            .add('exnihilosequentia:tuff_pebble', 0.05)
+            .add('exdeorum:andesite_pebble', 0.05)
+            .add('exdeorum:basalt_pebble', 0.05)
+            .add('exdeorum:blackstone_pebble', 0.05)
+            .add('exdeorum:calcite_pebble', 0.05)
+            .add('exdeorum:deepslate_pebble', 0.05)
+            .add('exdeorum:diorite_pebble', 0.05)
+            .add('exdeorum:dripstone_pebble', 0.05)
+            .add('exdeorum:granite_pebble', 0.05)
+            .add('exdeorum:stone_pebble', 0.05)
+            .add('exdeorum:tuff_pebble', 0.05)
             .input(csi.dior)
-            .add('exnihilosequentia:andesite_pebble', 0.05)
-            .add('exnihilosequentia:basalt_pebble', 0.05)
-            .add('exnihilosequentia:blackstone_pebble', 0.05)
-            .add('exnihilosequentia:calcite_pebble', 0.05)
-            .add('exnihilosequentia:deepslate_pebble', 0.05)
-            .add('exnihilosequentia:diorite_pebble', 0.05)
-            .add('exnihilosequentia:dripstone_pebble', 0.05)
-            .add('exnihilosequentia:granite_pebble', 0.05)
-            .add('exnihilosequentia:stone_pebble', 0.05)
-            .add('exnihilosequentia:tuff_pebble', 0.05);
+            .add('exdeorum:andesite_pebble', 0.05)
+            .add('exdeorum:basalt_pebble', 0.05)
+            .add('exdeorum:blackstone_pebble', 0.05)
+            .add('exdeorum:calcite_pebble', 0.05)
+            .add('exdeorum:deepslate_pebble', 0.05)
+            .add('exdeorum:diorite_pebble', 0.05)
+            .add('exdeorum:dripstone_pebble', 0.05)
+            .add('exdeorum:granite_pebble', 0.05)
+            .add('exdeorum:stone_pebble', 0.05)
+            .add('exdeorum:tuff_pebble', 0.05);
 
         global.withXycraftWorld(() => {
             // Waterlogged Dust Sieving
@@ -295,13 +295,13 @@ global.notHardmode(() => {
         // sieve('string', 0.1, mud, 'minecraft:sugar_cane', false);
         // sieve('string', 0.25, mud, 'thermal:slime_mushroom_spores', false);
         // sieve('string', 0.15, mud, 'minecraft:mangrove_propagule', false);
-        // sieve('string', 0.2, mud, 'exnihilosequentia:mycelium_spores', false);
+        // sieve('string', 0.2, mud, 'exdeorum:mycelium_spores', false);
 
         // sieve('string', 0.15, rdirt, 'thermal:flax_seeds', false);
         // sieve('string', 0.15, rdirt, 'minecraft:potato', false);
         // sieve('string', 0.15, rdirt, 'minecraft:carrot', false);
         // sieve('string', 0.15, rdirt, 'minecraft:beetroot_seeds', false);
-        // sieve('string', 0.15, rdirt, 'exnihilosequentia:grass_seeds', false);
+        // sieve('string', 0.15, rdirt, 'exdeorum:grass_seeds', false);
         // sieve('string', 0.15, rdirt, 'minecraft:bamboo', false);
         // sieve('string', 0.15, rdirt, 'minecraft:wheat_seeds', false);
         // sieve('string', 0.05, rdirt, 'farmersdelight:rice_panicle', false);
@@ -309,11 +309,11 @@ global.notHardmode(() => {
         // sieve('string', 0.10, rdirt, 'minecraft:melon_seeds', false);
 
         // //Waterlogged
-        // sieve('string', 0.05, sand, 'exnihilosequentia:brain_coral_larva', true);
-        // sieve('string', 0.05, sand, 'exnihilosequentia:tube_coral_larva', true);
-        // sieve('string', 0.05, sand, 'exnihilosequentia:bubble_coral_larva', true);
-        // sieve('string', 0.05, sand, 'exnihilosequentia:horn_coral_larva', true);
-        // sieve('string', 0.05, sand, 'exnihilosequentia:fire_coral_larva', true);
+        // sieve('string', 0.05, sand, 'exdeorum:brain_coral_larva', true);
+        // sieve('string', 0.05, sand, 'exdeorum:tube_coral_larva', true);
+        // sieve('string', 0.05, sand, 'exdeorum:bubble_coral_larva', true);
+        // sieve('string', 0.05, sand, 'exdeorum:horn_coral_larva', true);
+        // sieve('string', 0.05, sand, 'exdeorum:fire_coral_larva', true);
         // sieve('string', 0.05, sand, 'minecraft:sea_pickle', true);
         // sieve('string', 0.15, sand, 'kelp', true);
         // sieve('string', 0.15, sand, 'minecraft:seagrass', true);
@@ -350,7 +350,7 @@ global.notHardmode(() => {
         // sieve('string', .05, myc, 'minecraft:brown_mushroom', false);
         // sieve('string', .05, myc, 'minecraft:red_mushroom', false);
         // sieve('string', .5, myc, 'minecraft:dirt', false);
-        // sieve('string', .3, myc, 'exnihilosequentia:mycelium_spores', false);
+        // sieve('string', .3, myc, 'exdeorum:mycelium_spores', false);
 
         /*
         sieve('flint', 0.1, gravel, 'gtceu:crushed_silver_ore', false);

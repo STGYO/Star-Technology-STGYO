@@ -22,8 +22,8 @@
 
 //     //making compost
 //     event.custom({
-//         "type": "exnihilosequentia:precipitate",
-//         "fluid": ('exnihilosequentia:sea_water'),
+//         "type": "exdeorum:precipitate",
+//         "fluid": ('exdeorum:sea_water'),
 //         "input": {
 //             "tag": "kubejs:ball_of_greens"},
 //         "result": 'kubejs:ball_compost'
@@ -31,7 +31,7 @@
 
 //     event.recipes.gtceu.large_barrel(id('ball_compost'))
 //         .itemInputs('#kubejs:ball_of_greens')
-//         .inputFluids('exnihilosequentia:sea_water 1000')
+//         .inputFluids('exdeorum:sea_water 1000')
 //         .itemOutputs('kubejs:ball_compost')
 //         .duration(80);
 
@@ -60,7 +60,7 @@
 //         .chancedOutput('minecraft:melon_seeds', 1000, 1000)
 //         .chancedOutput('minecraft:beetroot_seeds', 500, 1000)
 //         .chancedOutput('thermal:flax_seeds', 1500, 1000)
-//         .chancedOutput('exnihilosequentia:grass_seeds', 1000, 1000)
+//         .chancedOutput('exdeorum:grass_seeds', 1000, 1000)
 //         .chancedOutput('farmersdelight:cabbage_seeds', 1000, 1000)
 //         .duration(240)
 //         .EUt(32);
@@ -75,7 +75,7 @@
 
 //     event.recipes.gtceu.centrifuge(id('ball_compost'))
 //         .itemInputs('kubejs:ball_compost')
-//         .chancedOutput('exnihilosequentia:mycelium_spores', 3000, 1000)
+//         .chancedOutput('exdeorum:mycelium_spores', 3000, 1000)
 //         .chancedOutput('thermal:slime_mushroom_spores', 5000, 1000)
 //         .duration(240)
 //         .EUt(32);
@@ -149,7 +149,7 @@
 //             event.block.popItemFromFace(Item.of('thermal:flax_seeds'), 'up');
 //         }
 //         if (Math.random() < 0.10) {
-//             event.block.popItemFromFace(Item.of('exnihilosequentia:grass_seeds'), 'up');
+//             event.block.popItemFromFace(Item.of('exdeorum:grass_seeds'), 'up');
 //         }
 //         if (Math.random() < 0.10) {
 //             event.block.popItemFromFace(Item.of('farmersdelight:cabbage_seeds'), 'up');
@@ -170,7 +170,7 @@
 //     //using compost
 //     if (event.player.isCrouching() && event.player.getMainHandItem() === 'kubejs:ball_compost') {
 //         if (Math.random() < 0.30) {
-//             event.block.popItemFromFace(Item.of('exnihilosequentia:mycelium_spores'), 'up');
+//             event.block.popItemFromFace(Item.of('exdeorum:mycelium_spores'), 'up');
 //         }
 //         if (Math.random() < 0.50) {
 //             event.block.popItemFromFace(Item.of('thermal:slime_mushroom_spores'), 'up');

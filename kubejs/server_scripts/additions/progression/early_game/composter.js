@@ -176,13 +176,13 @@ global.notHardmode(() => {
         // 100%
         [
             'farmersdelight:stuffed_pumpkin_block',
-            'exnihilosequentia:cooked_silkworm',
-            'exnihilosequentia:grass_seeds',
+            'exdeorum:cooked_silkworm',
+            'exdeorum:grass_seeds',
             'minecraft:cake',
-            'exnihilosequentia:mycelium_spores',
+            'exdeorum:mycelium_spores',
             'farmersdelight:brown_mushroom_colony',
             'farmersdelight:apple_pie',
-            'exnihilosequentia:silkworm',
+            'exdeorum:silkworm',
             'farmersdelight:dumplings',
             'farmersdelight:red_mushroom_colony',
             'farmersdelight:chocolate_pie',

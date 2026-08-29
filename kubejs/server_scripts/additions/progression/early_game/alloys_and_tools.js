@@ -12,7 +12,7 @@ global.notHardmode(() => {
 
         Object.entries(hammers).forEach(([type, input]) => {
             event
-                .shaped(Item.of(`exnihilosequentia:${type}_hammer`, '{Damage:0}'), [' I ', ' SI', 'S  '], {
+                .shaped(Item.of(`exdeorum:${type}_hammer`, '{Damage:0}'), [' I ', ' SI', 'S  '], {
                     I: input,
                     S: 'minecraft:stick',
                 })
